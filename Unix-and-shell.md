@@ -1,0 +1,1 @@
+This page is for the documentation of unix and shell scripting.
